@@ -7,7 +7,7 @@ android_app {
     manifest: "AndroidManifest.xml",
     system_ext_specific: true,
     static_libs: ["VendorSupport-preference"],
-    libs: ["framework-lmodroid"],
+    libs: ["framework-lmodroid.impl"],
     platform_apis: true,
     certificate: "platform",
     dex_preopt: {
